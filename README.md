@@ -15,7 +15,7 @@ I design and model robotic systems, from kinematics and control laws to embedded
 
 | Project | What it is |
 |---|---|
-| **Soft-robotic wrist rehabilitation sleeve** (MSc dissertation) | Design and simulation of a soft continuum wearable actuated by four Nitinol SMA springs, with an Assist-As-Needed control law designed for an ESP32 and a full kinematic model, validated in MATLAB/Simulink. Supervised by Prof. Shane Xie. |
+| [**Soft-robotic wrist rehabilitation sleeve**](https://github.com/sarjilsajid/wrist-rehab-sma-simulation) (MSc dissertation) | Design and simulation of a soft continuum wearable actuated by four Nitinol SMA springs, with an Assist-As-Needed control law designed for an ESP32 and a full kinematic model, validated in MATLAB/Simulink. Supervised by Prof. Shane Xie. |
 | [**FPGA Mandelbrot / Julia explorer**](https://github.com/sarjilsajid/fpga-mandelbrot-julia-explorer) (team of 3) | Real-time fractal renderer in Verilog on a DE1-SoC with a Q4.20 fixed-point pipeline and LCD output. |
 | **Robot design studies** | Modular surgical robot, hexacopter waterway litter collector and ankle rehabilitation exoskeleton: kinematics, control architecture and SolidWorks CAD. |
 | **Air Canvas** (BTech, published 2023) | Gesture-based drawing with Python/OpenCV on a Raspberry Pi; published in the STD Journal. |

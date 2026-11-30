@@ -1,21 +1,28 @@
-# Hi, I'm Sarjil Ahmad 👋
+# Hi, I'm Sarjil Ahmad
 
-🎓 MSc Mechatronics & Robotics Engineering – University of Leeds  
-🤖 Focus: Soft Robotics | Rehabilitation Devices | Control Systems  
+**Graduate Robotics & Automation Engineer** · MSc Mechatronics and Robotics Engineering, University of Leeds (2026)
 
-## 🔧 Current Project
-Spring-Based Wrist Rehabilitation Device using Soft Robotics  
+I design and model robotic systems, from kinematics and control laws to embedded and FPGA implementation. I'm looking for graduate robotics, automation, controls and mechatronics roles in the UK.
 
-## 💡 Skills
-- Python, MATLAB  
-- Arduino, Embedded Systems  
-- SolidWorks (CAD)  
-- Control Systems  
+## What I work with
 
-## 📂 Projects
-- Soft Robotic Wrist Rehab Device (ongoing)
-- More projects coming soon...
+- **Robotics & control:** forward/inverse kinematics, Jacobians, DH parameters, PID and Assist-As-Needed control
+- **Embedded & digital:** C on ESP32, Verilog on FPGA (Intel Cyclone V / DE1-SoC), fixed-point arithmetic
+- **Modelling & design:** MATLAB, Simulink, SolidWorks, Fusion 360, FEA
+- **Software:** Python, Git
 
-## 📫 Contact
+## Projects
+
+| Project | What it is |
+|---|---|
+| **Soft-robotic wrist rehabilitation sleeve** (MSc dissertation) | Design and simulation of a soft continuum wearable actuated by four Nitinol SMA springs, with an Assist-As-Needed control law designed for an ESP32 and a full kinematic model, validated in MATLAB/Simulink. Supervised by Prof. Shane Xie. |
+| [**FPGA Mandelbrot / Julia explorer**](https://github.com/sarjilsajid/fpga-mandelbrot-julia-explorer) (team of 3) | Real-time fractal renderer in Verilog on a DE1-SoC with a Q4.20 fixed-point pipeline and LCD output. |
+| **Robot design studies** | Modular surgical robot, hexacopter waterway litter collector and ankle rehabilitation exoskeleton: kinematics, control architecture and SolidWorks CAD. |
+| **Air Canvas** (BTech, published 2023) | Gesture-based drawing with Python/OpenCV on a Raspberry Pi; published in the STD Journal. |
+
+**Up next:** a motor-control build on STM32/ESP32 with a custom KiCad PCB.
+
+## Contact
+
+- LinkedIn: [linkedin.com/in/sarjil-ahmad](https://www.linkedin.com/in/sarjil-ahmad)
 - Email: sarjilsajid@gmail.com
-- LinkedIn: https://www.linkedin.com/in/sarjil-ahmad?utm_source=share_via&utm_content=profile&utm_medium=member
